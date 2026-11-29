@@ -9,6 +9,18 @@
     "geom:bbox":"-61.87235,17.12493,-61.87235,17.12493",
     "geom:latitude":17.12493,
     "geom:longitude":-61.87235,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Yepton",
+    "gn:country_code":"AG",
+    "gn:dem":38,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11882961,
+    "gn:latitude":17.12493,
+    "gn:longitude":-61.87235,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Yepton",
+    "gn:timezone":"America/Antigua",
     "iso:country":"AG",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668191 (Saint John), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11882961: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11882961"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895090081,
-    "wof:lastmodified":1795746178,
+    "wof:lastmodified":1795932319,
     "wof:name":"Yepton",
     "wof:parent_id":85668191,
     "wof:placetype":"locality",

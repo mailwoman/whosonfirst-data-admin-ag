@@ -9,6 +9,18 @@
     "geom:bbox":"-61.87432,17.05735,-61.87432,17.05735",
     "geom:latitude":17.05735,
     "geom:longitude":-61.87432,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Roses",
+    "gn:country_code":"AG",
+    "gn:dem":27,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11881352,
+    "gn:latitude":17.05735,
+    "gn:longitude":-61.87432,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Roses",
+    "gn:timezone":"America/Antigua",
     "iso:country":"AG",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668187 (Saint Mary), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11881352: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11881352"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895008428,
-    "wof:lastmodified":1795734941,
+    "wof:lastmodified":1795932319,
     "wof:name":"Roses",
     "wof:parent_id":85668187,
     "wof:placetype":"locality",

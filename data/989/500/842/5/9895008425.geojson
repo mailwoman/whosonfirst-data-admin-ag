@@ -9,6 +9,18 @@
     "geom:bbox":"-61.85441,17.07154,-61.85441,17.07154",
     "geom:latitude":17.07154,
     "geom:longitude":-61.85441,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Dunnings",
+    "gn:country_code":"AG",
+    "gn:dem":22,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":3576270,
+    "gn:latitude":17.07154,
+    "gn:longitude":-61.85441,
+    "gn:modification_date":"2018-06-08",
+    "gn:name":"Dunnings",
+    "gn:timezone":"America/Antigua",
     "iso:country":"AG",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668187 (Saint Mary), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3576270: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3576270"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895008425,
-    "wof:lastmodified":1795734941,
+    "wof:lastmodified":1795932319,
     "wof:name":"Dunnings",
     "wof:parent_id":85668187,
     "wof:placetype":"locality",

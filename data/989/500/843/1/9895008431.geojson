@@ -9,6 +9,18 @@
     "geom:bbox":"-61.83406,17.14634,-61.83406,17.14634",
     "geom:latitude":17.14634,
     "geom:longitude":-61.83406,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Friars Hill",
+    "gn:country_code":"AG",
+    "gn:dem":83,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11881392,
+    "gn:latitude":17.14634,
+    "gn:longitude":-61.83406,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Friars Hill",
+    "gn:timezone":"America/Antigua",
     "iso:country":"AG",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668191 (Saint John), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11881392: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11881392"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895008431,
-    "wof:lastmodified":1795734941,
+    "wof:lastmodified":1795932319,
     "wof:name":"Friars Hill",
     "wof:parent_id":85668191,
     "wof:placetype":"locality",
