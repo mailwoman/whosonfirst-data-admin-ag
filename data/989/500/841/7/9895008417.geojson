@@ -9,6 +9,18 @@
     "geom:bbox":"-61.75312,17.03147,-61.75312,17.03147",
     "geom:latitude":17.03147,
     "geom:longitude":-61.75312,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Piccadilly",
+    "gn:country_code":"AG",
+    "gn:dem":69,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":3576059,
+    "gn:latitude":17.03147,
+    "gn:longitude":-61.75312,
+    "gn:modification_date":"2026-05-11",
+    "gn:name":"Piccadilly",
+    "gn:timezone":"America/Antigua",
     "iso:country":"AG",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668181 (Saint Paul), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3576059: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3576059"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895008417,
-    "wof:lastmodified":1795734941,
+    "wof:lastmodified":1795932319,
     "wof:name":"Piccadilly",
     "wof:parent_id":85668181,
     "wof:placetype":"locality",

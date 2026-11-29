@@ -9,7 +9,19 @@
     "geom:bbox":"-61.81752,17.08837,-61.81752,17.08837",
     "geom:latitude":17.08837,
     "geom:longitude":-61.81752,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Sugar Factory",
+    "gn:country_code":"AG",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13561025,
+    "gn:latitude":17.08837,
+    "gn:longitude":-61.81752,
+    "gn:modification_date":"2026-02-02",
+    "gn:name":"Sugar Factory",
     "gn:population":1051,
+    "gn:timezone":"America/Antigua",
     "iso:country":"AG",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85668191 (Saint John), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13561025: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13561025"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895008457,
-    "wof:lastmodified":1795734941,
+    "wof:lastmodified":1795932319,
     "wof:name":"Sugar Factory",
     "wof:parent_id":85668191,
     "wof:placetype":"locality",

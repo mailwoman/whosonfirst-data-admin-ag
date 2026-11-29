@@ -9,6 +9,18 @@
     "geom:bbox":"-61.76991,17.07527,-61.76991,17.07527",
     "geom:latitude":17.07527,
     "geom:longitude":-61.76991,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Sandersons",
+    "gn:country_code":"AG",
+    "gn:dem":65,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":3576013,
+    "gn:latitude":17.07527,
+    "gn:longitude":-61.76991,
+    "gn:modification_date":"2018-06-08",
+    "gn:name":"Sandersons",
+    "gn:timezone":"America/Antigua",
     "iso:country":"AG",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668173 (Saint Peter), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3576013: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3576013"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895008415,
-    "wof:lastmodified":1795734941,
+    "wof:lastmodified":1795932319,
     "wof:name":"Sandersons",
     "wof:parent_id":85668173,
     "wof:placetype":"locality",

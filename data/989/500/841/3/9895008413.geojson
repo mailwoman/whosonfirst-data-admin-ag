@@ -9,6 +9,18 @@
     "geom:bbox":"-61.83731,17.02552,-61.83731,17.02552",
     "geom:latitude":17.02552,
     "geom:longitude":-61.83731,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Tramontania",
+    "gn:country_code":"AG",
+    "gn:dem":12,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":3575961,
+    "gn:latitude":17.02552,
+    "gn:longitude":-61.83731,
+    "gn:modification_date":"2018-06-08",
+    "gn:name":"Tramontania",
+    "gn:timezone":"America/Antigua",
     "iso:country":"AG",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668187 (Saint Mary), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 3575961: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/3575961"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895008413,
-    "wof:lastmodified":1795734941,
+    "wof:lastmodified":1795932319,
     "wof:name":"Tramontania",
     "wof:parent_id":85668187,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"-61.81704,17.07291,-61.81704,17.07291",
     "geom:latitude":17.07291,
     "geom:longitude":-61.81704,
+    "gn:admin1_code":"04",
+    "gn:asciiname":"Martin Hill",
+    "gn:country_code":"AG",
+    "gn:dem":105,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11881747,
+    "gn:latitude":17.07291,
+    "gn:longitude":-61.81704,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Martin Hill",
+    "gn:timezone":"America/Antigua",
     "iso:country":"AG",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668191 (Saint John), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11881747: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11881747"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895008446,
-    "wof:lastmodified":1795734941,
+    "wof:lastmodified":1795932319,
     "wof:name":"Martin Hill",
     "wof:parent_id":85668191,
     "wof:placetype":"locality",

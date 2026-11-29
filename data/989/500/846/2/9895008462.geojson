@@ -9,7 +9,19 @@
     "geom:bbox":"-61.71223,17.08487,-61.71223,17.08487",
     "geom:latitude":17.08487,
     "geom:longitude":-61.71223,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"St. Peter Parish",
+    "gn:country_code":"AG",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13590585,
+    "gn:latitude":17.08487,
+    "gn:longitude":-61.71223,
+    "gn:modification_date":"2026-03-03",
+    "gn:name":"St. Peter Parish",
     "gn:population":5325,
+    "gn:timezone":"America/Antigua",
     "iso:country":"AG",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85668177 (Saint Philip), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13590585: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13590585"
         }
     ],
     "mz:is_current":1,
@@ -54,7 +71,7 @@
         }
     ],
     "wof:id":9895008462,
-    "wof:lastmodified":1795734941,
+    "wof:lastmodified":1795932319,
     "wof:name":"St. Peter Parish",
     "wof:parent_id":85668177,
     "wof:placetype":"locality",

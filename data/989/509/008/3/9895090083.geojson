@@ -9,6 +9,18 @@
     "geom:bbox":"-61.88753,17.04214,-61.88753,17.04214",
     "geom:latitude":17.04214,
     "geom:longitude":-61.88753,
+    "gn:admin1_code":"05",
+    "gn:asciiname":"Picarts",
+    "gn:country_code":"AG",
+    "gn:dem":5,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11883146,
+    "gn:latitude":17.04214,
+    "gn:longitude":-61.88753,
+    "gn:modification_date":"2018-06-11",
+    "gn:name":"Picarts",
+    "gn:timezone":"America/Antigua",
     "iso:country":"AG",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85668187 (Saint Mary), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11883146: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11883146"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895090083,
-    "wof:lastmodified":1795746178,
+    "wof:lastmodified":1795932319,
     "wof:name":"Picarts",
     "wof:parent_id":85668187,
     "wof:placetype":"locality",
